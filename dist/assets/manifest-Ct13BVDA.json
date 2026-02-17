@@ -1,0 +1,8 @@
+{
+  "name": "Card Dungeon",
+  "short_name": "CardDungeon",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0a0a12",
+  "theme_color": "#c9a84c"
+}
